@@ -1,4 +1,4 @@
-FROM mariadb:12.2
+FROM mariadb:13.1
 
 ENV DEBIAN_FRONTEND=noninteractive
 
